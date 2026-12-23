@@ -318,11 +318,11 @@ describe("App formatting snapshots", () => {
     await user.click(await screen.findByRole("button", { name: "Paste" }));
 
     expect(
-      await screen.findByRole("textbox", { name: "Source" }),
+      await screen.findByRole("textbox", {
+        name: "Source",
+        description: "1 line, 18 characters",
+      }),
     ).toHaveTextContent("==Pasted heading==");
-    expect(
-      screen.getByRole("textbox", { name: "Source" }),
-    ).toHaveAccessibleDescription("1 line, 18 characters");
     expect(
       screen.queryByRole("button", { name: "Load example" }),
     ).not.toBeInTheDocument();
