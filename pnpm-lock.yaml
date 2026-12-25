@@ -36,8 +36,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/libertinus-serif':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@lezer/common':
         specifier: ^1.5.5
         version: 1.5.7
@@ -479,8 +479,8 @@ packages:
   '@fontsource-variable/jetbrains-mono@5.3.0':
     resolution: {integrity: sha512-F32xpS2NsGYoQi2ADSkKTgpJj7ozajsGgDJ8woTnqjmIB+dxDIqImjl4pXZVEExu8UFZ2ndhmX18EBS/hdz3Lw==}
 
-  '@fontsource/libertinus-serif@5.3.0':
-    resolution: {integrity: sha512-re9MYtKfLFxZxlcfV127IqG87wM7kYF9o//xfZufzsr2z22+tfKu5xRJwS9oMksI1fuyh5H9OWQFtVYM8ypiDg==}
+  '@fontsource/libertinus-serif@5.3.1':
+    resolution: {integrity: sha512-IPdPyPoEzgh1BXA67TQDar4/3R5eooJTvN0Ao4TjEkjDCesu5CFZ/ifmDm7BlC/3lyICUSVnZ6GAqcuy7OmHYQ==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3271,7 +3271,7 @@ snapshots:
 
   '@fontsource-variable/jetbrains-mono@5.3.0': {}
 
-  '@fontsource/libertinus-serif@5.3.0': {}
+  '@fontsource/libertinus-serif@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
